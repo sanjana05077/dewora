@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap');
+:root{--ink:#2b2628;--soft:#7d7478;--rose:#a8566f;--line:#eee6e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,sans-serif;font-weight:300;line-height:1.7;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,nav b{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:14px}
+h2{font-size:2rem;margin:34px 0 14px}
+h3{font-size:1.35rem}
+nav{position:sticky;top:0;z-index:5;background:#fff;display:flex;flex-wrap:wrap;gap:28px;align-items:center;padding:18px 6%;border-bottom:1px solid var(--line)}
+nav b{margin-right:auto;font-size:1.8rem;letter-spacing:.04em}
+nav a:hover{color:var(--rose)}
+.drop{position:relative}
+.drop div{display:none;position:absolute;top:100%;left:-16px;min-width:200px;max-height:65vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 16px;box-shadow:0 16px 40px #2b262814}
+.drop div a{display:block;padding:5px 0}
+.drop:hover div,.drop:focus-within div{display:block}
+main{max-width:1200px;margin:auto;padding:56px 6% 80px}
+button,select,input{font:inherit;color:var(--ink);background:#fff;border:1px solid #ddd2d5;border-radius:30px;padding:7px 20px;margin:4px;cursor:pointer}
+button:hover,button.on{border-color:var(--rose);color:var(--rose)}
+.buy{background:var(--ink);border-color:var(--ink);color:#fff}
+.buy:hover{background:var(--rose);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:32px;margin-top:30px}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px;transition:box-shadow .25s}
+.card:hover{box-shadow:0 18px 40px #2b262814}
+.card p{color:var(--soft);margin:4px 0}
+.photo{position:relative;height:220px;display:grid;place-items:center;overflow:hidden;margin-bottom:14px;background:#fff}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff}
+.bottle{width:62px;height:120px;border-radius:14px;border:1px solid #e6d3d9;background:linear-gradient(90deg,#fff,#f6e6ea);position:relative;margin-top:24px}
+.bottle::before{content:"";position:absolute;bottom:100%;left:16px;width:28px;height:24px;border-radius:4px 4px 0 0;background:var(--ink)}
+.stars{color:var(--rose)}
+.link{text-decoration:underline;text-underline-offset:3px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;padding:40px 6%;border-top:4px solid #0b1f4d;border-bottom:4px solid #0b1f4d}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:#0b1f4d;text-decoration:underline}
+footer .brand{display:flex;align-items:center;gap:12px;align-self:flex-start;font:600 2rem 'Cormorant Garamond',serif;color:#0b1f4d}
+footer .icon{width:48px;height:48px;border-radius:50%;background:#0b1f4d;color:#fff;display:grid;place-items:center}
+footer{background:#0b1f4d;color:#fff;border-color:#0b1f4d}
+footer a, footer h3, footer .brand{color:#fff}
+footer a:hover{color:#cfd8ff}
+footer .icon{background:#fff;color:#0b1f4d}
+footer .social{display:flex;gap:14px;margin-top:10px}
+footer .social a{width:44px;height:44px;padding:0;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:1.2rem}
+footer .social a:hover{background:#fff;color:#0b1f4d;text-decoration:none}
+
+body.home{min-height:100vh;display:flex;flex-direction:column}
+.home main{flex:1;width:100%;max-width:none;padding:90px 6%;color:#fff;
+  background:linear-gradient(#06153a80,hwb(223 2% 77% / 0.502)),url("leaves.png") center/cover no-repeat}
+.home main button{margin-top:18px}
+.home main .buy{background:#fff;border-color:#fff;color:#0b1f4d}
+
+nav{background:rgba(11,31,77,.65);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(100px);color:#fff;border-bottom-color:transparent}
+nav b{color:#fff}
+nav a:hover{color:#cfd8ff}
+nav .drop div{background:rgba(11,31,77,.95);border-color:transparent}
+.home main{margin-top:-84px;padding-top:170px}
+.buy {
+    background-color: #0b1f4d ;
+    color: white ;
+    border: 2px solid #0b1f4d ;
+}
+.buy:hover {
+    background-color: #1e40af;
+    color: white;
+}
+/*---page background only---*/
+body.skincare-page,body.about,body.reviews,body.customers,body.cosmetics,body.contacts{
+    background-image: linear-gradient(rgba(255,255,255,.6), rgba(255,255,255,.6)), url("skincare-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/*---card---*/
+.card{transition:transform .4s ease, box-shadow .3s ease, border-color .3s ease}
+.card:hover{transform:translateY(-10px) scale(1.04);box-shadow:0 24px 50px rgba(11,31,77,.35);border-color:#0b1f4d;position:relative;z-index:2}
+.card{background:#fff;border-radius:16px;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease}
+.card:hover{transform:translateY(-10px) scale(1.04);box-shadow:0 24px 50px rgba(11,31,77,.35);border-color:#0b1f4d;position:relative;z-index:2}
+.card{border:0.5px solid #738cc5;box-shadow:0 6px 18px rgba(13, 30, 68, 0.15)}
+.card .photo img{height:100%;object-fit:contain;background:#fff;border-radius:10px}
+.return{background-color:#4f7be0 !important;color:#fff !important;border:2px solid #4f7be0 }
+.return:hover{background-color:#6f93e8 !important;border-color:#6f93e8 }
+#orders button{font-size:.85em;padding:6px 15px;margin:3px 3px 0 0}
+/*---dustbin icon---*/
+#orders .delete{background:none;border:1px solid #ccd3e6;color:#0b1f4d;font-size:.65em;padding:5px 9px;margin:4px 0 0 4px}
+#orders .delete:hover{background:#0b1f4d;color:#fff;border-color:#0b1f4d}
